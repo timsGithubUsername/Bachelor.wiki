@@ -1,0 +1,1 @@
+![](https://github.com/timsGithubUsername/Bachelor/blob/main/doku/waveIOv1.jpg?raw=true)
